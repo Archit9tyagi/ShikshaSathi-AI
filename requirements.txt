@@ -1,0 +1,46 @@
+# Flask and Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+gunicorn==21.2.0
+
+# AI and NLP
+anthropic==0.23.0
+langchain==0.1.0
+langchain-community==0.0.13
+
+# Vector Database and Embeddings
+chromadb==0.4.22
+sentence-transformers==2.3.1
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Validation
+pydantic==2.5.3
+
+# Environment Management
+python-dotenv==1.0.0
+
+# Utilities
+requests==2.31.0
+urllib3==2.1.0
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+pytest-asyncio==0.21.1
+
+# Code Quality
+black==23.12.1
+flake8==7.0.0
+bandit==1.7.5
+safety==2.3.5
+
+# Performance & Monitoring (Optional)
+redis==5.0.1
+locust==2.18.0
+
+# Development Tools
+ipython==8.19.0
