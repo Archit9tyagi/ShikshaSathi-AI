@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "../../../Documents/SikshaSathi-AI"
+		},
+		{
+			"path": "../{backend,frontend,data"
+		},
+		{
+			"path": "../backend"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../frontend"
+		}
+	],
+	"settings": {}
+}
